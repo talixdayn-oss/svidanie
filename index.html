@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Саған арналған хат ✨</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Невидимый плеер -->
+    <audio id="bgMusic" loop>
+        <source src="music.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Анимация жүрекшелер үшін -->
+    <div class="hearts-container" id="heartsContainer"></div>
+
+    <!-- Бастапқы бет: Құпия кодпен кіру -->
+    <div class="welcome-screen" id="welcomeScreen">
+        <div class="welcome-card">
+            <div style="font-size: 60px; margin-bottom: 15px;">✉️</div>
+            <h1>Саған жолданған құпия хат бар</h1>
+            <p style="margin-bottom: 15px; font-weight: 600; color: #ff4d6d;">Подсказка: Бір сұлу арудың туған күні мен жылы...</p>
+            
+            <!-- Поле для ввода полной даты -->
+            <input type="text" id="codeInp" placeholder="Күні.Айы.Жылы (ДД.ММ.ГГГГ)" maxlength="10" style="padding: 12px 20px; font-size: 1rem; border-radius: 50px; border: 2px solid #ffc2d1; margin-bottom: 20px; width: 80%; text-align: center; outline: none;">
+            <p id="errorMsg" style="color: red; font-size: 0.9rem; margin-top: -10px; margin-bottom: 15px; display: none;">Құпия код қате, қайтадан байқап көр</p>
+            
+            <button id="startBtn">Хатты ашу</button>
+        </div>
+    </div>
+
+    <!-- Негізгі бет -->
+    <div class="card id-card" id="mainCard" style="display: none;">
+        <h1 id="questionTitle">Аяжан, менімен кездесуге барасың ба?</h1>
+        <p id="questionText">Мен ерекше бір орын дайындап қойдым. Қайда баратынымыз құпия, бірақ саған ұнайтынына сенімдімін. Сенен тек келісем деген жауап қажет!</p>
+
+        <div class="btn-container">
+            <button id="yesBtn">Иә</button>
+            <button id="noBtn">Жоқ</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
